@@ -1,2 +1,3 @@
-# Java-labsheet7-programs
-BCA Lab Sheet 7 – Practical Assignment
+Java Lab Sheet 7
+
+This folder contains Java practical programs for Lab Sheet 7.
